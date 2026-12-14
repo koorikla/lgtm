@@ -10,7 +10,7 @@ dependencies:
     repository: "https://charts.min.io/"
 
   - name: mimir-distributed
-    version: 6.0.6
+    version: 6.2.3
     repository: "https://grafana.github.io/helm-charts"
   - name: loki
     version: 7.0.0
